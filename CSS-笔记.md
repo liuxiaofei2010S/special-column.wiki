@@ -38,6 +38,8 @@
 
 2.过渡/动画效果
 
+  from 与 to 可以使用百分数代替
+
       span {
         animation: slideOut 0.3s;
         -moz-animation: slideOut 0.3s; /* Firefox */
