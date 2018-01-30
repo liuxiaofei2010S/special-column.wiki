@@ -28,3 +28,5 @@
 　 “..”–代表上一层目录。 
 
 　 “/”–代表根目录。 
+
+   另外 ./SubDir2/BeRef.gif  可以省略”./”直接用引用  SubDir2/BeRef.gif
