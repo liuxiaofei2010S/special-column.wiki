@@ -36,6 +36,19 @@
       }
     }
 
+2.多行超出省略效果
+    
+    
+    div {
+      -ms-text-overflow: ellipsis;
+      text-overflow: ellipsis;
+      display: -webkit-box; /** 对象作为伸缩盒子模型显示 **/
+      -webkit-box-orient: vertical; /** 设置或检索伸缩盒对象的子元素的排列方式 **/
+      -webkit-line-clamp: 6; /** 显示的行数 **/
+      overflow: hidden;
+    }
+
+
 2.过渡/动画效果
 
   from 与 to 可以使用百分数代替
