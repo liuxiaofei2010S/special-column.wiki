@@ -98,3 +98,10 @@
            right: 48px;
          }
       }
+
+
+3.记忆性属性
+  
+    background-position: 0px center;
+
+一二参数分别为：X、Y轴
