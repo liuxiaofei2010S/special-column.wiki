@@ -1,1 +1,1 @@
-Welcome to the interview-learn wiki!
+Welcome to the special-column wiki!
